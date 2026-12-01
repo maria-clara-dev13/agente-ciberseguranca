@@ -1,4 +1,4 @@
-\# 🛡️ Agente de Cibersegurança
+ 🛡️ Agente de Cibersegurança
 
 
 
@@ -10,7 +10,7 @@ O projeto utiliza uma Skill personalizada e uma base de conhecimento em Markdown
 
 
 
-\## 🎯 Objetivos
+ 🎯 Objetivos
 
 
 
@@ -26,7 +26,7 @@ O projeto utiliza uma Skill personalizada e uma base de conhecimento em Markdown
 
 
 
-\## 🧠 Tecnologias utilizadas
+ 🧠 Tecnologias utilizadas
 
 
 
@@ -42,7 +42,7 @@ O projeto utiliza uma Skill personalizada e uma base de conhecimento em Markdown
 
 
 
-\## 📁 Estrutura do projeto
+ 📁 Estrutura do projeto
 
 
 
@@ -80,7 +80,7 @@ agente-ciberseguranca/
 
 
 
-\## ⚙️ Funcionalidades
+ ⚙️ Funcionalidades
 
 
 
@@ -96,11 +96,11 @@ agente-ciberseguranca/
 
 
 
-\## 🚀 Como executar
+ 🚀 Como executar
 
 
 
-\### Pré-requisitos
+ Pré-requisitos
 
 
 
@@ -112,7 +112,7 @@ agente-ciberseguranca/
 
 
 
-\### Execução
+ Execução
 
 
 
@@ -156,7 +156,7 @@ O programa verificará os arquivos essenciais e iniciará o Hermes Agent.
 
 
 
-\## 📚 Base de conhecimento
+📚 Base de conhecimento
 
 
 
@@ -172,7 +172,7 @@ O projeto possui documentos sobre:
 
 
 
-\## 🔐 Segurança e uso responsável
+ 🔐 Segurança e uso responsável
 
 
 
@@ -188,7 +188,7 @@ O agente não deve apresentar vulnerabilidades hipotéticas como descobertas con
 
 
 
-\## 📌 Status do projeto
+ 📌 Status do projeto
 
 
 
@@ -200,7 +200,7 @@ Novas funcionalidades, melhorias na base de conhecimento e aprimoramentos na ger
 
 
 
-\## 👩‍💻 Autora
+ 👩‍💻 Autora
 
 
 
